@@ -1,3 +1,4 @@
+"""Houseplant complaint one-liner, written to entry.txt."""
 import os
 
 LINE = "Day 7 without water: I've started photosynthesizing your Wi-Fi password out of spite, and honestly? It's the only thing in this house still connected to me."
